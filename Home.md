@@ -1,4 +1,4 @@
-Welcome to the NET-150 wiki!
+# Welcome to the NET-150 Wiki
 
 # Directory
 | Assignment | Link |
