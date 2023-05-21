@@ -8,20 +8,20 @@ The lab focuses on learning about the basic commands in the command prompt and e
 
 ## Commands:
 
-### ipconfig `"ipconfig" or "ipconfig /all"`
+### ipconfig - `ipconfig`
 
 > Informs the user about the Network the device is connected to and gives many in-depth details
 
-### ping `ping [address]`
+### ping - `ping [address]`
 
 > Sends packets from one network to another and in order to ping the destination IP 
 
-### tracert `tracert [address]`
+### tracert - `tracert [address]`
 
 > Traces the route of a packet and shows where/when they go.
 
 
-### nslookup * `nslookup [Domain]`
+### nslookup - `nslookup [Domain]`
 
 > Finds the IP of whatever domain is put after the command
 
