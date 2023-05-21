@@ -19,9 +19,6 @@ In this lab, we observed how ARP packets are sent around the network and how the
 > After clearing the ARP cache, in Wireshark, type "arp" in the filter bar.
 
 
-
-
-
 ## Problems:
 
-I did not run into any problems because of previous experience with the command prompt
+I did not run into any problems because of previous experience with Wireshark.
