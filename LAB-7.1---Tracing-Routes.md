@@ -7,7 +7,7 @@ In this lab, we had learned the use of the `tracert` command.
 
 ## Commands:
 
-### tracert `tracert` 
+### tracert - `tracert` 
 > Shows the path as well as the hops of a packet from the source address to the destination address. 
 
 
